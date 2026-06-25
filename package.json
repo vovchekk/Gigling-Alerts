@@ -1,0 +1,19 @@
+{
+  "name": "gigling-alert-bot",
+  "version": "0.1.0",
+  "description": "Telegram alerts for Gigling Racing and OpenSea Gigaverse Giglings listings.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node --check src/index.js && node --check src/bot.js && node --check src/watchers/racing.js && node --check src/watchers/opensea.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "playwright": "^1.57.0",
+    "telegraf": "^4.16.3"
+  }
+}
